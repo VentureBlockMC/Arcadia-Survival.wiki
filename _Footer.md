@@ -1,0 +1,1 @@
+Questions or concerns please contact us via <a href="http://discord.VentureBlockMC.com">Discord</a> in our Support channel.
