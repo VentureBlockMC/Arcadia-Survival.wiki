@@ -1,6 +1,6 @@
 <img src="https://i.ibb.co/fdFtb31/Venture-Block-Git-Hub-Dark-Aqua.png" alt="VentureBlockMC Arcadia" width="300" height="300">
 <hr>
-<h2>Server Information</h2>
+<h1>Server Information</h1>
 <ul>
   <li>Server name: VentureBlockMC</li>
   <li>Server IP: play.VentureBlockMC.com</li>
