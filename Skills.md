@@ -1,7 +1,7 @@
 # Aurelium Skills
 <i>Information pulled from developer plugin / wiki pages, links below</i><br>
 <p>Aurelium Skills | Advanced Skills, Stats, Abilities, and more...
-Aurelium Skills is a feature-packed skills plugin that enhances the vanilla survival experience. Players level up skills to earn stat buffs, unlock and level up abilities, and more. With an extensive configuration, the plugin is highly customizable, allowing you to tailor the experience to fit your server.</p>
+Aurelium Skills is a feature-packed skills plugin that enhances the vanilla survival experience. Players level up skills to earn stat buffs, unlock and level up abilities, and more. </p>
 
 # Skills
 <p>There are 15 skills for players to level, such as Farming, Mining, Fighting, and Enchanting. All skills are easily viewable in GUI inventory menus using /skills.
