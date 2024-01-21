@@ -6,7 +6,7 @@
   <li>Server IP: play.VentureBlockMC.com</li>
   <li>Discord: http://discord.VentureBlockMC.com</li>
   <li>Server Wiki: https://github.com/VentureBlockMC/Arcadia-Survival/wiki (Coming Soon)</li>
-  <li>Server Store: https://store.VentureBlockMC.com</li>
+  <li>Server Store: <a href="https://store.VentureBlockMC.com">https://store.VentureBlockMC.com</a></li>
 </ul>
 <h1>Server Details:</h1>
 <p><strong>Arcadia Survival</strong> was generated in Minecraft version 1.20.1 and released for beta trials on January 19th 2024 and opened for full release January 22nd 2024.</p>
