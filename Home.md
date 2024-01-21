@@ -4,8 +4,8 @@
 <ul>
   <li>Server name: VentureBlockMC</li>
   <li>Server IP: play.VentureBlockMC.com</li>
-  <li>Discord: http://discord.VentureBlockMC.com</li>
-  <li>Server Wiki: https://github.com/VentureBlockMC/Arcadia-Survival/wiki (Coming Soon)</li>
+  <li>Discord: <a href="http://discord.VentureBlockMC.com">http://discord.VentureBlockMC.com</a></li>
+  <li>Server Wiki: <a href="https://github.com/VentureBlockMC/Arcadia-Survival/wiki">https://github.com/VentureBlockMC/Arcadia-Survival/wiki</a> (Coming Soon)</li>
   <li>Server Store: <a href="https://store.VentureBlockMC.com">https://store.VentureBlockMC.com</a></li>
 </ul>
 <h1>Server Details:</h1>
