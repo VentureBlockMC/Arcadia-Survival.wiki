@@ -4,7 +4,7 @@
 Aurelium Skills is a feature-packed skills plugin that enhances the vanilla survival experience. Players level up skills to earn stat buffs, unlock and level up abilities, and more. </p>
 
 # Skills
-<p>There are 15 skills for players to level, such as Farming, Mining, Fighting, and Enchanting. All skills are easily viewable in GUI inventory menus using /skills.
+There are 15 skills for players to level, such as Farming, Mining, Fighting, and Enchanting. All skills are easily viewable in GUI inventory menus using /skills.
 * Farming - Harvest crops to earn Farming XP
 * Foraging - Cut trees to earn Foraging XP
 * Mining - Mine stone and ores to earn Mining XP
@@ -14,7 +14,6 @@ Aurelium Skills is a feature-packed skills plugin that enhances the vanilla surv
 * Defense - Take damage from entities to earn Defense XP
 * Fighting - Fight mobs with melee weapons to earn Fighting XP
 * Endurance - Walk and run to earn Endurance XP
-</p>
 
 # Stats
 There are 6 stats that buff the player:
