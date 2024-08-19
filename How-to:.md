@@ -16,7 +16,7 @@ Place a sign in front of a chest or shulker box and type the following:
 
 5. Then `PUNCH the sign with the item in hand` that you want to sell.<br>
 
-### Successfully created shop signs
+*Successfully created shop signs*
 ![Sell Sign-Empty](https://i.ibb.co/KrncSvF/Sell-Sign-Empty.jpg)
 ![Sell Sign-Stocked](https://i.ibb.co/hcJpVFW/Sell-Sign-Stocked.jpg)<br>
 _`RED` text indicates the shop is out of stock.  `GREEN` text indicates the shop has stock_<br>
