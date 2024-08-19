@@ -2,7 +2,7 @@
 How to BUY from or SELL to at player shops.<br>
 * To `BUY` from another players shop, **click on the sign**<br>
 * To `SELL` to another players shop, click on the sign**<br>
-* `COMBO SHOPS` Click on the `left side` of the sign to SELL, click on the `right side` of the sign to BUY<br>
+* `COMBO SHOPS` Click on the `left side of the sign to SELL`, click on the `right side of the sign to BUY`<br>
 <hr>
 
 # `Sell Shops`
