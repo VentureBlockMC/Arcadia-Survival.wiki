@@ -4,7 +4,8 @@ How to information will go here.
 
 # Player Shops
 Players are able to create their own shops on their claims to sell or buy to other players.  Here is how to create a player shop on Arcadia.<br><br>
-## `SELL CHEST` (How to create a shop to SELL items to others)
+## `HOW TO MAKE A SELL CHEST`
+_Shop sign for selling items to other players._ 
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to sell per transaction: In this case we will sell 2 of the items, `2`.
