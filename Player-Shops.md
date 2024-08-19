@@ -9,6 +9,7 @@ How to BUY from or SELL to at player shops.<br>
 * Chest / Double Chest
 * Shulker Box
 * Barrel
+<hr>
 
 # `Sell Shops`
 _This type of shop is made to **SELL ITEMS** to other players_<br>
