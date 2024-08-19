@@ -3,7 +3,7 @@ How to information will go here.
 # Claiming Land
 
 # Player Shops
-## `HOW TO USE`
+## `How to use Shops`
 How to BUY from or SELL to at player shops.<br>
 * **To `BUY` items from another players sell shop, click on the sign**<br>
 * **To `SELL` items to another players buy shop, click on the sign**<br>
@@ -11,7 +11,7 @@ How to BUY from or SELL to at player shops.<br>
 <hr>
 
 \# **Types of shops players can create**
-## `SELL SHOP`
+## `Sell Shop`
 _Shop for `selling items` to other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
@@ -34,7 +34,7 @@ _*A all `RED` sign indicates you have not set the items to sell.  `PUNCH the sig
 
 ***
 
-## `BUY SHOP`
+## `Buy Shop`
 _Shop for `BUYING` items from other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
@@ -61,7 +61,7 @@ _*A all `RED` sign indicates you have not set the items to buy.  `PUNCH the sign
 
 ***
 
-## `COMBO`
+## `Combo Shop`
 _Shop for `SELLING` and `BUYING` items to and from other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
