@@ -12,16 +12,16 @@ Place a sign in front of a chest or shulker box and type the following:
 
 ![Sell Sign-Format](https://i.ibb.co/hFjf2yw/Sell-Sign-Make.jpg)
 
-5. Then **punch** the sign with the **item in hand** that you want to sell.<br>
+5. Then `PUNCH the sign with the item in hand` that you want to sell.<br>
 
 ### Successfully created shop signs
 ![Sell Sign-Empty](https://i.ibb.co/KrncSvF/Sell-Sign-Empty.jpg)
 ![Sell Sign-Stocked](https://i.ibb.co/hcJpVFW/Sell-Sign-Stocked.jpg)<br>
 _`RED` text indicates the shop is out of stock.  `GREEN` text indicates the shop has stock_<br>
 
-### Incomplete Shop Sign Example
+**Incomplete Shop Sign Example**<br>
 ![Incomplete Shop Sign](https://i.ibb.co/cNV1tNF/Sell-Sign-Incomplete.jpg)<br>
-_*A all `RED` sign indicates you have not set the items to sell.  `punch the sign with the ITEM IN HAND` that you want to sell*_
+_*A all `RED` sign indicates you have not set the items to sell.  `PUNCH the sign with the ITEM IN HAND` that you want to sell*._
 
 ***
 
@@ -34,11 +34,24 @@ Place a sign in front of a chest or shulker box and type the following:
 
 ![Buy Sign-Format](https://i.ibb.co/Hx6pTBP/Buy-Sign-Format.jpg)<br>
 
-Then **punch** the sign with the **item in hand** that you want to sell.<br>
+5. Then `PUNCH the sign with the item in hand` that you want to buy.<br>
+
+### Successfully created shop signs<br>
+![Buy Sign-Complete](https://i.ibb.co/L0nXmvq/Buy-Sign.jpg)<br>
+_`YELLOW` text indicates the shop is a buy shop._<br>
+
+\# **_Prevent over buying of blocks from others_**<br>
+_If you are worried about buying too much blocks from other players you can simply use a filler block to fill up extra slots within the shop chest._<br>
+_Example: Rename a stack of `sticks` to filler and place them inside the chest, leave 1-3 slots open within the chest.  Your shop will only buy from others if there is inventory room within the shop chest for the items you are buying._<br>
+![Filler Items](https://i.ibb.co/8DJMcD0/Filler-Items.jpg) 
 
 ### Incomplete Shop Sign Example<br>
 ![Incomplete Shop Sign](https://i.ibb.co/ZWwhpdk/Buy-Sign-Incomplete.jpg)<br>
-_*If your shop does not work and the text is all `RED` your shop has not been completed just yet, you still need to `HOLD THE ITEM YOU WISH TO SELL IN YOUR HAND` and punch the sign*_
+_*A all `RED` sign indicates you have not set the items to buy.  `PUNCH the sign with the ITEM IN HAND` that you want to buy*._
+
+***
+
+## **To trade items with other players**
 
 
 # Player Warps
