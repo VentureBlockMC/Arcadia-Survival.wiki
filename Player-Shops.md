@@ -148,4 +148,8 @@ _*A all `RED` sign indicates you have not set the items to Trade.<br>*_
 \# **Appearance**<br>
 This is how your shop should appear if done, correctly.  Here I am trading 2 Cobblestone for 3 Dirt.<br>
 
-![image](https://github.com/user-attachments/assets/0175e271-d588-4a92-a9e8-cc7d676f5e15)
+![image](https://github.com/user-attachments/assets/0175e271-d588-4a92-a9e8-cc7d676f5e15)<br>
+<hr>
+
+# `Frequently asked questions`
+
