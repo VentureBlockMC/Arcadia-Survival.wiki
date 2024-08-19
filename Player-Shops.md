@@ -5,7 +5,7 @@ How to BUY from or SELL to at player shops.<br>
 * `COMBO SHOPS` Click on the `left side of the sign to SELL`, click on the `right side of the sign to BUY`<br>
 <hr>
 
-# Chest Types Allowed
+# Storage container types
 * Chest / Double Chest
 * Shulker Box
 * Barrel
@@ -13,7 +13,7 @@ How to BUY from or SELL to at player shops.<br>
 # `Sell Shops`
 _This type of shop is made to **SELL ITEMS** to other players_<br>
 <br>
-Place a sign in front of a chest or shulker box and type the following:
+Place a sign in front of a storage container and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to sell per transaction: In this case we will sell 2 of the items, `2`.
 3. On line #3 type in the price you want to sell the items for, in this case we will specify $3.00: `3`
@@ -41,7 +41,7 @@ _*A all `RED` sign indicates you have not set the items to sell.  `PUNCH the sig
 # `Buy Shops`
 _This type of shop is made to **BUY ITEMS** from other players_<br>
 <br>
-Place a sign in front of a chest or shulker box and type the following:
+Place a sign in front of a storage container and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to buy per transaction: In this case we will buy 2 of the items, `2`.
 3. On line #3 type in the price you want to buy the items for, in this case we will specify $3.00: `3`
@@ -74,7 +74,7 @@ _*A all `RED` sign indicates you have not set the items to buy.  `PUNCH the sign
 # `Combo Shops`
 _This type of shop is for **SELLING and BUYING** items to and from other players._<br>
 <br>
-Place a sign in front of a chest or shulker box and type the following:
+Place a sign in front of a storage container and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to buy or sell per transaction: In this case we will buy 2 of the items, `2`.
 3. On line #3 type the price to `SELL` the items to you, then type the price to `BUY` the items from you.
