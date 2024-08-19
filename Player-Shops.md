@@ -76,7 +76,7 @@ _This type of shop is for **SELLING and BUYING** items to and from other players
 <br>
 Place a sign in front of a storage container and type the following:
 1. On line #1 type: `shop`
-2. On line #2 type in the amount of items you want to buy or sell per transaction: In this case we will buy 2 of the items, `2`.
+2. On line #2 type in the amount of items you want to buy or sell per transaction: In this case we will buy 4 of the items, `4`.
 3. On line #3 type the price to `SELL the items` to you, then type the price to `BUY the items` from you.
 4. On line #4 type in what the chest is for, in this case it is to sell items: `combo`<br>
 
