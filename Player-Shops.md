@@ -57,7 +57,7 @@ Place a sign in front of a chest or shulker box and type the following:
 ![Buy Sign-Complete](https://i.ibb.co/L0nXmvq/Buy-Sign.jpg)<br>
 _`YELLOW` text indicates the shop is a buy shop._<br>
 
-### _Prevent over buying of blocks from others_
+### _Prevent over buying_
 _If you are worried about buying too much blocks from other players you can simply use a filler block to fill up extra slots within the shop chest._<br>
 _Example: Rename a stack of `sticks` to filler and place them inside the chest, leave 1-3 slots open within the chest.  Your shop will only buy from others if there is inventory room within the shop chest for the items you are buying._<br>
 ![Filler Items](https://i.ibb.co/8DJMcD0/Filler-Items.jpg) 
