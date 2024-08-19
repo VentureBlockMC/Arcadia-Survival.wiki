@@ -5,7 +5,7 @@ How to BUY from or SELL to at player shops.<br>
 * **_`COMBO SHOPS`_ Click on the `left` side of the sign to SELL, click on the `right` side to BUY**<br>
 <hr>
 
-## `Sell Shop`
+# `Sell Shop`
 _Shop for `selling items` to other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
@@ -32,7 +32,7 @@ _*A all `RED` sign indicates you have not set the items to sell.  `PUNCH the sig
 
 ***
 
-## `Buy Shop`
+# `Buy Shop`
 _Shop for `BUYING` items from other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
@@ -62,7 +62,7 @@ _*A all `RED` sign indicates you have not set the items to buy.  `PUNCH the sign
 
 ***
 
-## `Combo Shop`
+# `Combo Shop`
 _Shop for `SELLING` and `BUYING` items to and from other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
