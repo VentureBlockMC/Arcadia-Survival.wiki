@@ -5,7 +5,7 @@ How to information will go here.
 # Player Shops
 Players are able to create their own shops on their claims to sell or buy to other players.  Here is how to create a player shop on Arcadia.<br><br>
 ## `SELL TO PLAYERS`
-_Shop sign for selling items to other players._ 
+_Shop sign for selling items to other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to sell per transaction: In this case we will sell 2 of the items, `2`.
@@ -16,18 +16,19 @@ Place a sign in front of a chest or shulker box and type the following:
 
 5. Then `PUNCH the sign with the item in hand` that you want to sell.<br>
 
-*Successfully created shop signs*
+\# **Successfully created shop signs**<br>
 ![Sell Sign-Empty](https://i.ibb.co/KrncSvF/Sell-Sign-Empty.jpg)
 ![Sell Sign-Stocked](https://i.ibb.co/hcJpVFW/Sell-Sign-Stocked.jpg)<br>
 _`RED` text indicates the shop is out of stock.  `GREEN` text indicates the shop has stock_<br>
 
-**Incomplete Shop Sign Example**<br>
+\# **Incomplete Shop Sign Example**<br>
 ![Incomplete Shop Sign](https://i.ibb.co/cNV1tNF/Sell-Sign-Incomplete.jpg)<br>
 _*A all `RED` sign indicates you have not set the items to sell.  `PUNCH the sign with the ITEM IN HAND` that you want to sell*._
 
 ***
 
-## `BUY CHEST` (How to create a shop to BUY items from others)
+## `BUY FROM PLAYERS`
+_Shop sign for selling items to other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to buy per transaction: In this case we will buy 2 of the items, `2`.
@@ -38,7 +39,7 @@ Place a sign in front of a chest or shulker box and type the following:
 
 5. Then `PUNCH the sign with the item in hand` that you want to buy.<br>
 
-### Successfully created shop signs<br>
+\# **Successfully created shop signs**<br>
 ![Buy Sign-Complete](https://i.ibb.co/L0nXmvq/Buy-Sign.jpg)<br>
 _`YELLOW` text indicates the shop is a buy shop._<br>
 
@@ -47,13 +48,14 @@ _If you are worried about buying too much blocks from other players you can simp
 _Example: Rename a stack of `sticks` to filler and place them inside the chest, leave 1-3 slots open within the chest.  Your shop will only buy from others if there is inventory room within the shop chest for the items you are buying._<br>
 ![Filler Items](https://i.ibb.co/8DJMcD0/Filler-Items.jpg) 
 
-### Incomplete Shop Sign Example<br>
+\# **Incomplete Shop Sign Example**<br>
 ![Incomplete Shop Sign](https://i.ibb.co/ZWwhpdk/Buy-Sign-Incomplete.jpg)<br>
 _*A all `RED` sign indicates you have not set the items to buy.  `PUNCH the sign with the ITEM IN HAND` that you want to buy*._
 
 ***
 
-## `COMBO CHEST` (How to create a shop to SELL and BUY items for items with others)
+## `SELL and BUY`
+_Shop sign for selling and buying items to and from other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to buy per transaction: In this case we will buy 2 of the items, `2`.
