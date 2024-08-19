@@ -22,6 +22,7 @@ Place a sign in front of a chest or shulker box and type the following:
 ![Sell Sign-Format](https://i.ibb.co/hFjf2yw/Sell-Sign-Make.jpg)
 
 5. Then `PUNCH the sign with the item in hand` that you want to sell.<br>
+<hr>
 
 
 \# **Successfully created shop signs**<br>
@@ -32,8 +33,8 @@ _`RED` text indicates the shop is out of stock.  `GREEN` text indicates the shop
 
 \# **Incomplete Shop Sign Example**<br>
 
-_*A all `RED` sign indicates you have not set the items to sell.  `PUNCH the sign with the ITEM IN HAND` that you want to sell*._<br>
 ![Incomplete Shop Sign](https://i.ibb.co/cNV1tNF/Sell-Sign-Incomplete.jpg)<br>
+_*A all `RED` sign indicates you have not set the items to sell.  `PUNCH the sign with the ITEM IN HAND` that you want to sell*._
 
 ***
 
@@ -48,8 +49,10 @@ Place a sign in front of a chest or shulker box and type the following:
 ![Buy Sign-Format](https://i.ibb.co/Hx6pTBP/Buy-Sign-Format.jpg)<br>
 
 5. Then `PUNCH the sign with the item in hand` that you want to buy.<br>
+<hr>
 
 \# **Successfully created shop signs**<br>
+
 ![Buy Sign-Complete](https://i.ibb.co/L0nXmvq/Buy-Sign.jpg)<br>
 _`YELLOW` text indicates the shop is a buy shop._<br>
 
@@ -59,6 +62,7 @@ _Example: Rename a stack of `sticks` to filler and place them inside the chest, 
 ![Filler Items](https://i.ibb.co/8DJMcD0/Filler-Items.jpg) 
 
 \# **Incomplete Shop Sign Example**<br>
+
 ![Incomplete Shop Sign](https://i.ibb.co/ZWwhpdk/Buy-Sign-Incomplete.jpg)<br>
 _*A all `RED` sign indicates you have not set the items to buy.  `PUNCH the sign with the ITEM IN HAND` that you want to buy*._
 
