@@ -1,7 +1,3 @@
-How to information will go here.
-
-# Claiming Land
-
 # Player Shops
 ## `How to use Shops`
 How to BUY from or SELL to at player shops.<br>
@@ -75,6 +71,3 @@ Place a sign in front of a chest or shulker box and type the following:
 2. On line #2 type in the amount of items you want to buy per transaction: In this case we will buy 2 of the items, `2`.
 3. On line #3 type the price to `SELL` the items to you, then type the price to `BUY` the items from you.
 4. On line #4 type in what the chest is for, in this case it is to sell items: `combo`<br>
-
-
-# Player Warps
