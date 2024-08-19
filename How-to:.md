@@ -3,7 +3,13 @@ How to information will go here.
 # Claiming Land
 
 # Player Shops
-Players are able to create their own shops on their claims to sell or buy to other players.  Here is how to create a player shop on Arcadia.<br><br>
+How to BUY from or SELL to at player shops.<br>
+* **To `BUY` items from another players sell shop, click on the sign**<br>
+* **To `SELL` items to another players buy shop, click on the sign**<br>
+* **_`COMBO SHOPS`_ Click on the `left` side of the sign to SELL, click on the `right` side to BUY**<br>
+<hr><br>
+**Types of Shops**
+
 ## `SELL TO PLAYERS`
 _Shop sign for selling items to other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
