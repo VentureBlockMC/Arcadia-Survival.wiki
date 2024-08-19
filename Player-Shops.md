@@ -18,7 +18,7 @@ Place a sign in front of a storage container and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to sell per transaction: In this case we will sell 2 of the items, `2`.
 3. On line #3 type in the price you want to sell the items for, in this case we will specify $3.00: `3`
-4. On line #4 type in what the chest is for, in this case it is to sell items: `sell`<br>
+4. On line #4 type in what the shop is for, in this case it is to sell items: `sell`<br>
 
 ![Sell Sign-Format](https://i.ibb.co/hFjf2yw/Sell-Sign-Make.jpg)
 
@@ -46,7 +46,7 @@ Place a sign in front of a storage container and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to buy per transaction: In this case we will buy 2 of the items, `2`.
 3. On line #3 type in the price you want to buy the items for, in this case we will specify $3.00: `3`
-4. On line #4 type in what the chest is for, in this case it is to sell items: `buy`<br>
+4. On line #4 type in what the shop is for, in this case it is to sell items: `buy`<br>
 
 ![Buy Sign-Format](https://i.ibb.co/Hx6pTBP/Buy-Sign-Format.jpg)<br>
 
@@ -79,7 +79,7 @@ Place a sign in front of a storage container and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to buy or sell per transaction: In this case we will buy 4 of the items, `4`.
 3. On line #3 type the price to `SELL the items to you`, then type the price to `BUY the items from you`.
-4. On line #4 type in what the chest is for, in this case it is to sell items: `combo`<br>
+4. On line #4 type in what the shop is for, in this case it is to sell items: `combo`<br>
 
 ![Combo Sign-Format](https://i.ibb.co/qMYQZkH/Combo-Sign-Format.jpg)
 <br>
@@ -99,3 +99,24 @@ _`YELLOW` text indicates the shop is a buy shop, `GREEN` text indicates the shop
 
 ![Combo Sign-Incomplete](https://i.ibb.co/xggSPsJ/Combo-Sign-Incomplete.jpg)<br>
 _*A all `RED` sign indicates you have not set the items to buy/sell.  `PUNCH the sign with the ITEM IN HAND` that you want to buy/sell*_.
+
+***
+
+# `Barter Shops`
+_This type of shop is made to **BARTER/TRADE** with other players_<br>
+<br>
+Place a sign in front of a storage container and type the following:
+1. On line #1 type: `shop`
+2. On line #2 type in the amount of items you want to trade per transaction: In this case we will trade 3 of our items, `3`.
+3. On line #3 type in the amount of items you want to trade for per transaction: In this case we will accept 2 for our 3 items, `2`<br>
+(_We will trade 3 of our items for 2 of the items we need_)
+4. On line #4 type in what the shop is for, in this case it is to barter items: `barter`<br>
+
+![Combos Sign-Format](https://i.ibb.co/FWNfjKH/Barter-Sign.jpg)<br>
+(_We will trade 3 of our items for 2 of the items we need_)
+<br>
+5. Then `PUNCH the sign with the item in hand we are trading`, then `PUNCH the sign with the item in hand we are trading for`.<br>
+<hr>
+
+\# **Successfully created shop signs**
+<br>
