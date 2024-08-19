@@ -86,8 +86,8 @@ Place a sign in front of a storage container and type the following:
 5. Then `PUNCH the sign with the item in hand` that you want to buy and/or sell.<br>
 <hr>
 
-\# **Successfully created shop signs**
-<br>
+\# **Successfully created shop signs**<br>
+
 ![Combo Shop-Sign](https://i.ibb.co/9hRG0m6/Combo-Sign.jpg)<br>
 _`YELLOW` text indicates the shop is a buy shop, `GREEN` text indicates the shop is a sell shop._
 <br>
@@ -115,8 +115,16 @@ Place a sign in front of a storage container and type the following:
 ![Combos Sign-Format](https://i.ibb.co/FWNfjKH/Barter-Sign.jpg)<br>
 (_We will trade 3 of our items for 2 of the items we need_)
 <br>
-5. Then `PUNCH the sign with the item in hand we are trading`, then `PUNCH the sign with the item in hand we are wanting`.<br>
+5. Then `PUNCH the sign with the item in hand we are trading`, then `PUNCH the sign with the item in hand you are wanting`.<br>
 <hr>
 
-\# **Successfully created shop signs**
-<br>
+\# **Successfully created shop signs**<br>
+
+![Barter Sign-Complete](https://i.ibb.co/Y8bF67W/Barter-Sign.jpg)<br>
+
+\# **Incomplete Shop Sign Example**<br>
+
+![Barter Sign-Incomplete](https://i.ibb.co/RPX4QjZ/Barter-Sign-Incomplete.jpg)<br>
+_*A all `RED` sign indicates you have not set the items to Trade.<br>*_
+* `PUNCH the sign with the ITEM IN HAND` that you want to Trade.<br>
+* `PUNCH the sign again with the ITEM IN HAND` that you are wanting.
