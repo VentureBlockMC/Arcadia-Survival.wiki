@@ -78,7 +78,7 @@ _*A all `RED` sign indicates you have not set the items to buy.  `PUNCH the sign
 \# **Appearance**<br>
 This is how your shop should appear if done, correctly.  Here I am Buying 3 oak signs for $2.00.<br>
 
-![image](https://github.com/user-attachments/assets/7d3f07c2-33ba-41f9-a0ef-4d83f31a453d)
+![image](https://github.com/user-attachments/assets/f6f35a05-0958-4a97-9206-d7deddf5c201)
 
 ***
 
