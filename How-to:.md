@@ -1,9 +1,10 @@
 How to information will go here.
 
 # Claiming Land
+
 # Player Shops
 Players are able to create their own shops on their claims to sell or buy to other players.  Here is how to create a player shop on Arcadia.<br><br>
-## **To sell to other players**<br>
+## `SELL CHEST` (How to create a shop to SELL items to others)
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to sell per transaction: In this case we will sell 2 of the items, `2`.
@@ -25,7 +26,7 @@ _*A all `RED` sign indicates you have not set the items to sell.  `PUNCH the sig
 
 ***
 
-## **To buy from other players**
+## `BUY CHEST` (How to create a shop to BUY items from others)
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
 2. On line #2 type in the amount of items you want to buy per transaction: In this case we will buy 2 of the items, `2`.
@@ -51,7 +52,12 @@ _*A all `RED` sign indicates you have not set the items to buy.  `PUNCH the sign
 
 ***
 
-## **To trade items with other players**
+## `COMBO CHEST` (How to create a shop to SELL and BUY items for items with others)
+Place a sign in front of a chest or shulker box and type the following:
+1. On line #1 type: `shop`
+2. On line #2 type in the amount of items you want to buy per transaction: In this case we will buy 2 of the items, `2`.
+3. On line #3 type the price to `SELL` the items to you, then type the price to `BUY` the items from you.
+4. On line #4 type in what the chest is for, in this case it is to sell items: `combo`<br>
 
 
 # Player Warps
