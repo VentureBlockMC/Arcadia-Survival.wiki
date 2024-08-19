@@ -35,7 +35,12 @@ _`RED` text indicates the shop is out of stock.  `GREEN` text indicates the shop
 \# **Incomplete Shop Sign Example**<br>
 
 ![Incomplete Shop Sign](https://i.ibb.co/cNV1tNF/Sell-Sign-Incomplete.jpg)<br>
-_*A all `RED` sign indicates you have not set the items to sell.  `PUNCH the sign with the ITEM IN HAND` that you want to sell*._
+_*A all `RED` sign indicates you have not set the items to sell.  `PUNCH the sign with the ITEM IN HAND` that you want to sell*._<br>
+
+\# **Appearance**<br>
+This is how your shop should appear if done, correctly.  Here I am selling 3 oak signs for $2.00.<br>
+
+![image](https://github.com/user-attachments/assets/1a1a349a-d598-4b5d-bb7a-08b9bc75027d)
 
 ***
 
@@ -68,7 +73,12 @@ _Example: Rename a stack of `sticks` to filler and place them inside the chest, 
 \# **Incomplete Shop Sign Example**<br>
 
 ![Incomplete Shop Sign](https://i.ibb.co/ZWwhpdk/Buy-Sign-Incomplete.jpg)<br>
-_*A all `RED` sign indicates you have not set the items to buy.  `PUNCH the sign with the ITEM IN HAND` that you want to buy*._
+_*A all `RED` sign indicates you have not set the items to buy.  `PUNCH the sign with the ITEM IN HAND` that you want to buy*._<br>
+
+\# **Appearance**<br>
+This is how your shop should appear if done, correctly.  Here I am Buying 3 oak signs for $2.00.<br>
+
+![image](https://github.com/user-attachments/assets/7d3f07c2-33ba-41f9-a0ef-4d83f31a453d)
 
 ***
 
@@ -98,7 +108,12 @@ _`YELLOW` text indicates the shop is a buy shop, `GREEN` text indicates the shop
 \# **Incomplete Shop Sign Example**<br>
 
 ![Combo Sign-Incomplete](https://i.ibb.co/xggSPsJ/Combo-Sign-Incomplete.jpg)<br>
-_*A all `RED` sign indicates you have not set the items to buy/sell.  `PUNCH the sign with the ITEM IN HAND` that you want to buy/sell*_.
+_*A all `RED` sign indicates you have not set the items to buy/sell.  `PUNCH the sign with the ITEM IN HAND` that you want to buy/sell*_.<br>
+
+\# **Appearance**<br>
+This is how your shop should appear if done, correctly.  Here I am Buying 4 oak signs for $2.00 and Selling 4 oak signs for $4.00.<br>
+
+![image](https://github.com/user-attachments/assets/5587e086-a9b8-4a9e-adb9-ecf078ba25a0)
 
 ***
 
