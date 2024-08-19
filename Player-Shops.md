@@ -127,4 +127,6 @@ Place a sign in front of a storage container and type the following:
 ![Barter Sign-Incomplete](https://i.ibb.co/RPX4QjZ/Barter-Sign-Incomplete.jpg)<br>
 _*A all `RED` sign indicates you have not set the items to Trade.<br>*_
 * `PUNCH the sign with the ITEM IN HAND` that you want to Trade.<br>
-* `PUNCH the sign again with the ITEM IN HAND` that you are wanting.
+* `PUNCH the sign again with the ITEM IN HAND` that you are wanting.<br>
+<br>
+![image](https://github.com/user-attachments/assets/0175e271-d588-4a92-a9e8-cc7d676f5e15)
