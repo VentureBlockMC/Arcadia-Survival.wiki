@@ -5,8 +5,7 @@ How to BUY from or SELL to at player shops.<br>
 * `COMBO SHOPS` Click on the `left side of the sign to SELL`, click on the `right side of the sign to BUY`<br>
 <hr>
 
-## Chest Types
-Allowed chest types for shops are the following:
+## Chest Types Allowed
 * Chest / Double Chest
 * Shulker Box
 * Barrel
