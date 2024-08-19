@@ -10,6 +10,8 @@ Place a sign in front of a chest or shulker box and type the following:
 3. On line #3 type in the price you want to sell the items for, in this case we will specify $3.00: `3`
 4. On line #4 type in what the chest is for, in this case it is to sell items: `sell`<br>
 
+![Sell Sign-Format](https://i.ibb.co/hFjf2yw/Sell-Sign-Make.jpg)
+
 Then **punch** the sign with the **item in hand** that you want to sell.
 
 ![Sell Sign-Empty](https://i.ibb.co/KrncSvF/Sell-Sign-Empty.jpg)
