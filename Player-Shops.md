@@ -115,7 +115,7 @@ Place a sign in front of a storage container and type the following:
 ![Combos Sign-Format](https://i.ibb.co/FWNfjKH/Barter-Sign.jpg)<br>
 (_We will trade 3 of our items for 2 of the items we need_)
 <br>
-5. Then `PUNCH the sign with the item in hand we are trading`, then `PUNCH the sign with the item in hand we are trading for`.<br>
+5. Then `PUNCH the sign with the item in hand we are trading`, then `PUNCH the sign with the item in hand we are wanting`.<br>
 <hr>
 
 \# **Successfully created shop signs**
