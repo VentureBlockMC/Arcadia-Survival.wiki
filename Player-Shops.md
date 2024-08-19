@@ -5,8 +5,8 @@ How to BUY from or SELL to at player shops.<br>
 * **_`COMBO SHOPS`_ Click on the `left` side of the sign to SELL, click on the `right` side to BUY**<br>
 <hr>
 
-\# **Types of shops players can create**
-## `Sell Shop`
+## Types of Shops
+### `Sell Shop`
 _Shop for `selling items` to other players._<br><br>
 Place a sign in front of a chest or shulker box and type the following:
 1. On line #1 type: `shop`
