@@ -62,7 +62,7 @@ _If you are worried about buying too much blocks from other players you can simp
 <br>
 _Example: Rename a stack of `sticks` to filler and place them inside the chest, leave 1-3 slots open within the chest.  Your shop will only buy from others if there is inventory room within the shop chest for the items you are buying._
 <br>
-![Filler Items](https://i.ibb.co/8DJMcD0/Filler-Items.jpg) 
+![Filler Items](https://i.ibb.co/8DJMcD0/Filler-Items.jpg)<br> 
 
 \# **Incomplete Shop Sign Example**<br>
 
@@ -79,3 +79,22 @@ Place a sign in front of a storage container and type the following:
 2. On line #2 type in the amount of items you want to buy or sell per transaction: In this case we will buy 2 of the items, `2`.
 3. On line #3 type the price to `SELL the items` to you, then type the price to `BUY the items` from you.
 4. On line #4 type in what the chest is for, in this case it is to sell items: `combo`<br>
+
+![Combo Sign-Format](https://i.ibb.co/qMYQZkH/Combo-Sign-Format.jpg)
+<br>
+5. Then `PUNCH the sign with the item in hand` that you want to buy and/or sell.<br>
+<hr>
+
+\# **Successfully created shop signs**
+<br>
+![Combo Shop-Sign](https://i.ibb.co/9hRG0m6/Combo-Sign.jpg)<br>
+_`YELLOW` text indicates the shop is a buy shop, `GREEN` text indicates the shop is a sell shop._
+<br>
+
+\# How to use a Combo shop as a player<br>
+`Right-click the left side` of the sign to `SELL to shop`, `Right-click the right side` of the sign to `BUY from shop`.<br>
+
+\# **Incomplete Shop Sign Example**<br>
+
+![Combo Sign-Incomplete](https://i.ibb.co/xggSPsJ/Combo-Sign-Incomplete.jpg)<br>
+_*A all `RED` sign indicates you have not set the items to buy/sell.  `PUNCH the sign with the ITEM IN HAND` that you want to buy/sell*_.
