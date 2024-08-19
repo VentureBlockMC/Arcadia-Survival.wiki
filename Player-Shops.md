@@ -1,5 +1,4 @@
-# Player Shops
-## `How to use Shops`
+# `How to use Shops`
 How to BUY from or SELL to at player shops.<br>
 * **To `BUY` items from another players sell shop, click on the sign**<br>
 * **To `SELL` items to another players buy shop, click on the sign**<br>
