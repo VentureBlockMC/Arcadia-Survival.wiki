@@ -25,7 +25,7 @@
 **Aliases:** `/pw`<br>
 **Permission Required:** NONE<br>
 **Note:** _You can also directly teleport to player warps by typing out the command plus warp name_: `/pw_ <warpName>`.<br>
-_To learn how to set a player warp, please refer to the player warp wiki_.
+_To learn how to set a player warp, please refer to the_ [Player Warp Wiki](https://github.com/VentureBlockMC/Arcadia-Survival/wiki/Player-Warps).
 
 
 
