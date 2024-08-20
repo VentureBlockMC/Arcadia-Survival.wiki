@@ -152,4 +152,5 @@ This is how your shop should appear if done, correctly.  Here I am trading 2 Cob
 <hr>
 
 # `Frequently asked questions`
+<li>Hologram is missing</li>
 
