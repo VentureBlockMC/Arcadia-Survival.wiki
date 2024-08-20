@@ -1,5 +1,5 @@
 \# **Useful commands available to players**<br>
-_Some commands will require rank in order to access / use_<br>
+\* _Some commands will require rank in order to access / use_<br>
 
 * **AFK**: `/afk`<br>
 Description: _Allows players to go AFK instead of being kicked due to inactivity_.<br>
