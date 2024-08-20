@@ -24,7 +24,8 @@
 **Command:** `/pwarp`<br>
 **Aliases:** `/pw`<br>
 **Permission Required:** NONE<br>
-**Note:** _You can also directly teleport to player warps by typing out the command plus warp name_: `/pw_ <warpName>`.
+**Note:** _You can also directly teleport to player warps by typing out the command plus warp name_: `/pw_ <warpName>`.<br>
+_To learn how to set a player warp, please refer to the player warp wiki_.
 
 
 
