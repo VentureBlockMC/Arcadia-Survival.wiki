@@ -152,6 +152,6 @@ This is how your shop should appear if done, correctly.  Here I am trading 2 Cob
 <hr>
 
 # `Frequently asked questions`
-* **Hologram is missing**:<br>
+## Hologram is missing
 If the space above the sale chest is obstructed, the hologram will automatically disable.
 
