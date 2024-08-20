@@ -3,6 +3,8 @@ How to BUY FROM or SELL TO player shops.<br>
 * To `BUY` from another players shop, **click on the sign**<br>
 * To `SELL` to another players shop, click on the sign**<br>
 * `COMBO SHOPS` Click on the `left side of the sign to SELL`, click on the `right side of the sign to BUY`<br>
+
+Shift + Right-Click to `BUY`/`SELL` a full stack.
 <hr>
 
 # Storage container types
